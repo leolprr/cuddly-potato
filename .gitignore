@@ -6,6 +6,12 @@ yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
 
+cd ~/motor-viabilidade
+git remote add origin https://github.com/SEU-USUARIO/viabilidade.git
+git branch -M main && git push -u origin main
+
+
+
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
